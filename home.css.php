@@ -1,7 +1,11 @@
+<?php
+    include "./variables.php"
+?>
+
 @font-face {
     font-family: GlitchFont;
-    src: url('/20XX-Webpage/public/static/CfGlitchCityRegular-L1vZ.ttf');
-  }
+    src: url(<?php echo $base_url . '/public/static/CfGlitchCityRegular-L1vZ.ttf' ?>);
+}
 
 html {
     width: 100vw;

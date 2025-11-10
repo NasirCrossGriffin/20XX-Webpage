@@ -1,34 +1,34 @@
 <?php
-
+    include "./variables.php"
 ?>
 
 <html>
     <head>
-        <link rel="stylesheet" href="/20XX-Webpage/home.css">
+        <?php echo "<link rel='stylesheet' href='" . $base_url . "/home.css.php'>" ?>
     </head>
     <body>
         <div class="background">
-            <img src="/20XX-Webpage/public/Outer-Space.jpg" alt=""/>
+            <?php echo "<img src=" . $base_url . "/public/Outer-Space.jpg alt=''/>" ?>
         </div>
         <div class="portrait">
-            <img src="/20XX-Webpage/public/Nasir-Griffin.png" />
+            <?php echo "<img src=" . $base_url . "/public/Nasir-Griffin.png alt=''/>" ?>
         </div>
         <div class="TextBox" id="TextBox">
 
         </div>
         <div class="HiddenSocials" id="Socials">
             <a href="https://www.youtube.com/@nasirgriffin-20XX">
-                <img src="/20XX-Webpage/public/YouTube.png" />
+                <?php echo "<img src=" . $base_url . "/public/YouTube.png alt=''/>" ?>
             </a>
 
             <a href="https://x.com/Nasir20XX">
-                <img src="/20XX-Webpage/public/X.png" />
+                <?php echo "<img src=" . $base_url . "/public/X.png alt=''/>" ?>
             </a>
 
             <a href="https://www.instagram.com/nasir_20xx/">
-                <img src="/20XX-Webpage/public/Instagram.png" />
+                <?php echo "<img src=" . $base_url . "/public/Instagram.png alt=''/>" ?>
             </a>
         </div>
-        <script src="/20XX-Webpage/home.js"></script>
+        <?php echo '<script src="' . $base_url . '/home.js"></script>' ?>
     </body>
 </html>
